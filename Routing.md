@@ -40,3 +40,17 @@ Depending on your coding style, you may prefer these alias methods that do the s
     Route::post( 'contact', function() {
         echo "Your message has been sent!";
     });
+
+## Dynamic Routes
+
+Sometimes you may need to show specific content depending on what information is in the path, like to show a user's profile. For this you would use Dynamic Routes.
+
+Dynamic Routes are the same as regular Routes, except they use placeholders. These placeholders are used to gather information that is later passed to the Route's callable action as parameters.
+
+Placeholders are defined using curly brackets `{placeholder}`, and can be named using letters only. You then define the same number of parameters in the callable function as you have placeholders and keep them in the same order. Although the placeholders and parameters do not need to use matching names, it is recommended you do this to save confusion later.
+
+### Example Code Snippet
+
+    Route::get('user/{name}/profile', function( $name ) {
+        echo $name . "'s Profile";
+    });
