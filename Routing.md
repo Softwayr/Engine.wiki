@@ -66,3 +66,17 @@ An example URL for this route would be `http://www.website.com/user/johndoe/prof
 Once you have finished creating all your routes, and the relevent content for them, you now need to dispatch the request to the route and the content.
 
     Route::dispatch();
+
+## 404 Not Found
+
+Whether someone is snooping around for hidden content, or you have deleted something that is supposed to be there, it is always useful to let your users know they have hit a dead end where no content lives.
+
+By default, the Softwayr Engine comes with a simple text message that will automatically be displayed when a 404 Not Found error occurs, however, you will probably want to make this look prettier and change the message.
+
+To have your own custom 404 Not Found message and bypass the default message, create a route the same way you normally would, except this time set the path to `not_found` and the content to what you want to be displayed.
+
+### Example Code Snippet
+
+    Route::get('not_found', function() {
+        echo "Sorry, nothing to be found here.";
+    });
