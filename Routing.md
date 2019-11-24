@@ -17,4 +17,4 @@ It takes 3 mandatory parameters, and one optional parameter. `String $method`, `
     // Homepage Route
     Route::create( 'GET', '', function() {
         echo "Welcome to the homepage!";
-    }
+    });
