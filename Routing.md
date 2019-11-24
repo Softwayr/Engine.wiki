@@ -3,11 +3,15 @@ In basic terms, routing takes the user to a specific page on the website or a sp
 ## Create Routes
 Before we start creating Routes, we need to use the Route class.
 
-    use Softwayr\Engine\Route;
+```php
+use Softwayr\Engine\Route;
+```
 
 Let's create our first Route with the static `create()` method.
 
-    Route::create( $method, $path, $action, $options );
+```php
+Route::create( $method, $path, $action, $options );
+```
 
 It takes 3 mandatory parameters, and one optional parameter. `String $method`, `String $path`, `callable $action`, and optionally `array $options`.
 
@@ -18,10 +22,12 @@ It takes 3 mandatory parameters, and one optional parameter. `String $method`, `
 
 ### Example Code Snippet: create()
 
-    // Homepage Route
-    Route::create( 'GET', '', function() {
-        echo "Welcome to the homepage!";
-    });
+```php
+// Homepage Route
+Route::create( 'GET', '', function() {
+    echo "Welcome to the homepage!";
+});
+```
 
 ### Alias Methods
 
@@ -35,15 +41,17 @@ Depending on your coding style, you may prefer these alias methods that do the s
 
 ### Example Code Snippet: get() and post()
 
-    // Contact Form Page
-    Route::get( 'contact', function() {
-        echo "Get in touch!";
-    });
-    
-    // Contact Form Submission
-    Route::post( 'contact', function() {
-        echo "Your message has been sent!";
-    });
+```php
+// Contact Form Page
+Route::get( 'contact', function() {
+    echo "Get in touch!";
+});
+
+// Contact Form Submission
+Route::post( 'contact', function() {
+    echo "Your message has been sent!";
+});
+```
 
 ## Dynamic Routes
 
@@ -55,9 +63,11 @@ Placeholders are defined using curly brackets `{placeholder}`, and can be named 
 
 ### Example Code Snippet
 
-    Route::get('user/{name}/profile', function( $name ) {
-        echo $name . "'s Profile";
-    });
+```php
+Route::get('user/{name}/profile', function( $name ) {
+    echo $name . "'s Profile";
+});
+```
 
 An example URL for this route would be `http://www.website.com/user/johndoe/profile`
 
@@ -65,7 +75,9 @@ An example URL for this route would be `http://www.website.com/user/johndoe/prof
 
 Once you have finished creating all your routes, and the relevent content for them, you now need to dispatch the request to the route and the content.
 
-    Route::dispatch();
+```php
+Route::dispatch();
+```
 
 ## 404 Not Found
 
@@ -77,6 +89,8 @@ To have your own custom 404 Not Found message and bypass the default message, cr
 
 ### Example Code Snippet
 
-    Route::get('not_found', function() {
-        echo "Sorry, nothing to be found here.";
-    });
+```php
+Route::get('not_found', function() {
+    echo "Sorry, nothing to be found here.";
+});
+```
