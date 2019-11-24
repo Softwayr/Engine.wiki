@@ -1,6 +1,10 @@
 In basic terms, routing takes the user to a specific page on the website or a specific part of the application.
 
 ## Create Routes
+Before we start creating Routes, we need to use the Route class.
+
+    use Softwayr\Engine\Route;
+
 Let's create our first Route with the static `create()` method.
 
     Route::create( $method, $path, $action, $options );
