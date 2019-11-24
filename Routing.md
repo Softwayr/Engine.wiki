@@ -60,3 +60,9 @@ Placeholders are defined using curly brackets `{placeholder}`, and can be named 
     });
 
 An example URL for this route would be `http://www.website.com/user/johndoe/profile`
+
+## Dispatch
+
+Once you have finished creating all your routes, and the relevent content for them, you now need to dispatch the request to the route and the content.
+
+    Route::dispatch();
