@@ -58,3 +58,5 @@ Placeholders are defined using curly brackets `{placeholder}`, and can be named 
     Route::get('user/{name}/profile', function( $name ) {
         echo $name . "'s Profile";
     });
+
+An example URL for this route would be `http://www.website.com/user/johndoe/profile`
