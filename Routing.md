@@ -34,10 +34,16 @@ Route::create( 'GET', '', function() {
 Depending on your coding style, you may prefer these alias methods that do the same as `create()` but without the `$method` parameter.
 
 **Get Routes**
-    Route::get( $path, $action, $options );
+
+```php
+Route::get( $path, $action, $options );
+```
 
 **Post Routes**
-    Route::post( $path, $action, $options );
+
+```php
+Route::post( $path, $action, $options );
+```
 
 ### Example Code Snippet: get() and post()
 
