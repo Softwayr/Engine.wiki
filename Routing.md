@@ -12,9 +12,31 @@ It takes 3 mandatory parameters, and one optional parameter. `String $method`, `
 `$action` is anything callable that is called (or actioned) when Route is accessed.
 `$options` is an optional array of additional Key => Value pairs to register with the Route that can be accessed later.
 
-### Example Code Snippet
+### Example Code Snippet: create()
 
     // Homepage Route
     Route::create( 'GET', '', function() {
         echo "Welcome to the homepage!";
+    });
+
+### Alias Methods
+
+Depending on your coding style, you may prefer these alias methods that do the same as `create()` but without the `$method` parameter.
+
+**Get Routes**
+    Route::get( $path, $action, $options );
+
+**Post Routes**
+    Route::post( $path, $action, $options );
+
+### Example Code Snippet: get() and post()
+
+    // Contact Form Page
+    Route::get( 'contact', function() {
+        echo "Get in touch!";
+    });
+    
+    // Contact Form Submission
+    Route::post( 'contact', function() {
+        echo "Your message has been sent!";
     });
