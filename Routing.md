@@ -59,6 +59,32 @@ Route::post( 'contact', function() {
 });
 ```
 
+## Route Options
+
+The last parameter when registering a route is for an array of additional options or settings to register along with the route. You can put anything here, but a good example is to name your route to help you identify it later.
+
+### Example Code Snippet
+
+```php
+$about_options = array(
+    "name" => "about_page"
+);
+Route::get('about', function() {
+    echo "The about page.";
+}, $about_options);
+```
+
+Later you can use `find()` and only one route should be returned because only one route has that unique name.
+
+```php
+$about_page = Route::find(
+    array(
+        "name" => "about_page"
+    )
+);
+```
+
+
 ## Dynamic Routes
 
 Sometimes you may need to show specific content depending on what information is in the path, like to show a user's profile. For this you would use Dynamic Routes.
